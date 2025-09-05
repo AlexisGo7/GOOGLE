@@ -1,0 +1,119 @@
+
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Roboto', sans-serif;
+}
+
+body {
+  background-color: #202124; /* Fondo oscuro */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  color: white;
+}
+
+
+.container {
+
+  background-color: #171717;
+  border-radius: 20px;
+  width: 700px;
+  max-width: 90%;
+  padding: 40px 60px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.5);
+  display: flex;
+  flex-direction: row;
+  gap: 30px;
+}
+
+.izq{
+    width: 90%;
+   
+}
+.izq img {
+  width: 48px;
+  margin-bottom: 10px;
+}
+
+
+.izq h1 {
+  font-size: 24px;
+  font-weight: 400;
+  margin-bottom: 5px;
+}
+
+.izq p {
+  font-size: 16px;
+  color: #9aa0a6;
+}
+
+.der input[type="text"] {
+  width: 100%;
+  padding: 14px;
+  background-color: transparent;
+  border: 1px solid #5f6368;
+  border-radius: 4px;
+  color: white;
+  font-size: 16px;
+  margin-top: 10px;
+}
+
+.der input[type="text"]::placeholder {
+  color: #9aa0a6;
+}
+
+.der a {
+  color: #8ab4f8;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+.der a:hover {
+  text-decoration: underline;
+}
+
+.der p {
+  font-size: 14px;
+  color: #9aa0a6;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+
+button.azul,
+button.azul1 {
+  padding: 10px 20px;
+  font-size: 14px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+button.azul {
+  background: none;
+  color: #8ab4f8;
+  margin-right: auto;
+}
+
+button.azul1 {
+  background-color: #8ab4f8;
+  color: black;
+  margin-left: auto;
+}
+
+button.azul1:hover {
+  background-color: #a0c2fa;
+}
+
+
+.botones {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 30px;
+}
+
